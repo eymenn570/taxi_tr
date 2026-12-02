@@ -1,0 +1,91 @@
+TR:
+
+ACIBADEM TAKSİ (BİRLİK TAKSİ)	TEPEBAŞI BELEDİYESİ ÖNÜ	330 38 10
+AKAR TAKSİ	AKARBAŞI MAH. ATATÜRK CAD. BAŞI NO:1	233 51 15
+ANEMON TAKSİ	NEO AVM YANI	340 40 50
+ARI TAKSİ	ARİFİYE MAH. KIBRIS ŞEHİTLERİ CAD. BELEDİYE YANI	231 15 15
+231 13 13
+AYAZ TAKSİ	ATATÜRK LİSESİ YANI	231 65 55
+BATIKENT TAKSİ	BATIKENT MH. BÜLENT ECEVİT BLV. DUMLUCA SK. KÖŞESİ	315 12 13
+CİCİ TAKSİ	İSTİKLAL MAH. SANTRAL SOKAK NO:BİLA	231 26 62
+ÇİÇEK TAKSİ	ATATÜRK BULVARI ŞHT. GÜNGÖREN BOSTAN SOKAK MİGROS KARŞISI	226 77 77
+ERTUĞRULGAZİ TAKSİ	E.GAZİ MAH. ÇİLEM CADDESİ BAYINDIRLIK KARŞISI	310 31 41
+335 04 05
+ES TAKSİ	ESKİŞEHİR DEVLET HASTANESİ ÖNÜ	237 47 45
+ETİ TAKSİ	ULUÖNDER MAH. YUNUSEMRE DEVLET HAST. ÖNÜ	335 33 55
+FEZA TAKSİ	ŞEKER MAH. GÜNDÜZBEY SK. NO: BİLA	231 22 22
+GAR TAKSİ	HOŞNUDİYE MAH.İSTASYON KARŞISI	231 87 82
+GÖKMEYDAN TAKSİ	GÖKMEYDAN MAH. F.ŞÜKRÜ CAD.	240 07 75
+237 99 88
+HAS TAKSİ	KIRMIZITOPRAK MAH. ERCAN SK. NO:1	232 07 88
+KENT TAKSİ	SAKARYA CAD. KARAKOL YANI	322 55 77
+KRAL TAKSİ	CENGİZ TOPEL CD.110 (HATBOYU)	231 11 11
+335 56 16
+MİNİ TAKSİ	KURTULUŞ MAH. ZİYAPAŞA CAD.	231 65 65
+MODA TAKSİ	HOŞNUDİYE MAH. KOLCU SOKAK N:202	231 33 36
+MURAT TAKSİ	 CUMHURİYET MH. SİVRİHİSAR CD.	231 38 38
+NİL TAKSİ	SANAYİ ÇARŞISI DEMİRCİ SK.	237 22 88
+NUR TAKSİ	ALANÖNÜ MH.CUMHURİYET BULVARI AKOĞLAN SK.	231 70 70
+ODUNPAZARI TAKSİ	PAŞA MH. YANI KEMAL ZEYTİNOĞLU CAD.	231 55 62
+ORGANİZE TAKSİ	ORGANİZE SANAYİ BÖLGESİ	236 06 06
+OTOGAR TAKSİ	YENİ TERMİNAL	231 37 38
+227 73 73
+ÖRNEK TAKSİ	İSTİKLAL MAH. ŞAİR FUZULİ CAD. NURGÜL SOKAK NO:1	231 53 93
+ÖZER TAKSİ	KUMLUBEL MAH. ESENLİ SK.	322 64 64
+PARK TAKSİ	SUBAY ORDUEVİ YANI	221 29 59
+RÜYAM TAKSİ	İHSANİYE MAH. MUTTALIP CAD.	231 40 40
+SAKARYA TAKSİ (ANADOLU TAKSİ)	ÇEVRE YOLU MUTTALIP KAVŞAĞI (zafer mah. Kula sk.)	322 67 67
+SARAY TAKSİ	ESNAF SARAYI YANI ERTUĞRULBEY SOKAK	233 70 71
+ŞAH TAKSİ	ÖĞRETMENLER CADDESİ STADYUM YANI	231 50 50
+225 44 55
+ŞİRİN TAKSİ	ŞİRİNTEPE MAH. SINIR SK.	335 35 00
+TIP TAKSİ	YENİDOĞAN MAH. (GÖKMEYDAN MAH. NİLGÜN SK.)	240 20 40
+YENİKENT TAKSİ	YENİKENT MAH. SEYİTGAZİ CAD. 9 B BLOK ÖNÜ	239 14 45
+YILDIZ TAKSİ	İHSANİYE MAH. FERAHİYE SK. N:1	231 80 56
+YILDIZTEPE TAKSİ	SEYİTGAZİ CAD. ÜZERİ (Yıldıztepe Mah. Dumlupınar Cad. No:2	239 16 53
+239 16 37
+YILMAZ TAKSİ	DELİKLİTAŞ MAH. İ.KARAROĞLANOĞLU CAD. (Hamamyolu Cad. No:79)	231 55 01
+YUNUSKENT TAKSİ	YENİDOĞAN MAH. SEVİNÇ CAD. ÜZERİ	217 59 58
+ZAFER TAKSİ	OSMANGAZİ MH. BEHİÇBEY SK. N:1 225 70 70
+
+EN:
+ACIBADEM TAXI (BİRLİK TAXI) — In front of Tepebaşı Municipality —   330 38 10
+AKAR TAXI — Beginning of Atatürk Avenue, Akarbaşı Neighborhood, No. 1 —   233 51 15
+ANEMON TAXI — Next to NEO Shopping Mall — 340 40 50
+ARI TAXI — Next to the Municipality, Kıbrıs Şehitleri Avenue, Arifiye Neighborhood — 231 15 15 / 231 13 13
+AYAZ TAXI — Next to Atatürk High School — 231 65 55
+BATIKENT TAXI — Corner of Dumluca Street and Bülent Ecevit Boulevard, Batıkent Neighborhood — 315 12 13
+CİCİ TAXI — Santral Street, İstiklal Neighborhood — 231 26 62
+ÇİÇEK TAXI — Across from Migros, Atatürk Boulevard — 226 77 77
+ERTUĞRULGAZİ TAXI — Çilem Avenue, across from the Public Works Office — 310 31 41 / 335 04 05
+ES TAXI — In front of Eskişehir State Hospital — 237 47 45
+ETİ TAXI — In front of Yunusemre State Hospital — 335 33 55
+FEZA TAXI — Gündüzbey Street, Şeker Neighborhood — 231 22 22
+GAR TAXI — Across from the railway station, Hoşnudiye Neighborhood — 231 87 82
+GÖKMEYDAN TAXI — F. Şükrü Avenue, Gökmeidan Neighborhood — 240 07 75 / 237 99 88
+HAS TAXI — Ercan Street, No. 1, Kırmızıtoprak Neighborhood — 232 07 88
+KENT TAXI — Next to the police station, Sakarya Avenue — 322 55 77
+KRAL TAXI — Cengiz Topel Avenue, No. 110 — 231 11 11 / 335 56 16
+MİNİ TAXI — Ziya Paşa Avenue, Kurtuluş Neighborhood — 231 65 65
+MODA TAXI — Kolcu Street, No. 202, Hoşnudiye Neighborhood — 231 33 36
+MURAT TAXI — Sivrihisar Avenue, Cumhuriyet Neighborhood — 231 38 38
+NİL TAXI — Demirci Street, Industrial Bazaar — 237 22 88
+NUR TAXI — Akoğlan Street, Cumhuriyet Boulevard — 231 70 70
+ODUNPAZARI TAXI — Near Paşa Neighborhood, Kemal Zeytinoğlu Avenue — 231 55 62
+ORGANİZE TAXI — Organized Industrial Zone — 236 06 06
+OTOGAR TAXI — New Bus Terminal — 231 37 38 / 227 73 73
+ÖRNEK TAXI — Nurgül Street, Şair Fuzuli Avenue, No. 1 — 231 53 93
+ÖZER TAXI — Esenli Street, Kumlubel Neighborhood — 322 64 64
+PARK TAXI — Next to the Military Officers' Club — 221 29 59
+RÜYAM TAXI — Muttalip Avenue, İhsaniye Neighborhood — 231 40 40
+SAKARYA TAXI (ANADOLU TAXI) — Muttalip Junction, Ring Road — 322 67 67
+SARAY TAXI — Next to Esnaf Sarayı, Ertuğrulbey Street — 233 70 71
+ŞAH TAXI — Next to the stadium, Öğretmenler Avenue — 231 50 50 / 225 44 55
+ŞİRİN TAXI — Sınır Street, Şirintepe Neighborhood — 335 35 00
+TIP TAXI — Yenidoğan Neighborhood, Nilgün Street — 240 20 40
+YENİKENT TAXI — In front of Block 9 B, Seyitgazi Avenue — 239 14 45
+YILDIZ TAXI — Ferahiye Street, No. 1, İhsaniye Neighborhood — 231 80 56
+YILDIZTEPE TAXI — Seyitgazi Avenue, Dumlupınar Avenue, No. 2 — 239 16 53 / 239 16 37
+YILMAZ TAXI — İ. Kararoğlanoğlu Avenue, Deliklitaş Neighborhood — 231 55 01
+YUNUSKENT TAXI — Sevinç Avenue, Yenidoğan Neighborhood — 217 59 58
+ZAFER TAXI — Behiçbey Street, No. 1, Osmangazi Neighborhood — 225 70 70
